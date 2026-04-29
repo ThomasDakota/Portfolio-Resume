@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #ece8f0;
+    /* soft background behind the container */
+    font-family: Arial, sans-serif;
+}
+
+/* PAGE BACKGROUND WRAPPER */
+.page-background {
+    background-color: #CDA3AF;
+    padding: 60px 0;
+    display: flex;
+    justify-content: center;
+}
+
+/* CONTAINER AROUND THE RESUME */
+.resume-container {
+    background: white;
+    width: 900px;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* INNER RESUME CONTENT */
+.resume {
+    width: 100%;
+}
+
+/* TOP SECTION */
+.top {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.photo {
+    width: 820px;
+    height: 560px;
+    background: url('images/Sakuraphoto.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+}
+
+.info h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.info h2 {
+    font-size: 18px;
+    margin: 5px 0 20px;
+    font-weight: 500;
+}
+
+.contact {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.summary {
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 0.8;
+}
+
+/* TWO COLUMNS */
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.item {
+    margin-bottom: 20px;
+}
+
+.year {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.icons {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0 30px;
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    background: #eee;
+    border-radius: 6px;
+}
+
+.hobbies,
+.things {
+    font-size: 14px;
+    line-height: 1.5;
+}
